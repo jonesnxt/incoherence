@@ -4,7 +4,7 @@ A simple tool for analyzing the semantic similarity of sentences within a prompt
 
 We use `BAAI/bge-large-en-v1.5` to get the cosine similarity between the embedding of each sentence in a prompt and the embedding of the entire prompt as a whole.
 
-Progressive similarity is the change in cosine similarity from adding that sentence to all previous sentences when compared to the entire prompt.
+We also get an incremental similarity, which is the change in cosine similarity from adding that sentence to all previous sentences when compared to the entire prompt. The idea is that each sentence should build on the one before it. A negative value would be bad here.
 
 It's hacked together and rough around the edges, but it might be helpful for you.
 
